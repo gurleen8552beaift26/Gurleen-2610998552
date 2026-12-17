@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-classes, Pseudo-elements and CSS Animation</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; line-height: 1.6; }
+    h1::after { content: ""; display: block; width: 80px; height: 4px; background: tomato; }
+    .link::before { content: "★ "; }
+    .link:hover { color: tomato; }
+    button { padding: 12px 24px; border: 0; background: #1f2a44; color: white; transition: transform 0.3s; cursor: pointer; }
+    button:hover { transform: scale(1.1) rotate(-2deg); background: tomato; }
+    button:active { transform: scale(0.95); }
+    .fade { background: #dbeafe; padding: 30px; text-align: center; animation: fade 2s infinite alternate; }
+    @keyframes fade { from { opacity: 0.1; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+<h1>Pseudo-classes, Pseudo-elements and CSS Animation</h1>
+  <a href="#" class="link">Hover over this link</a>
+  <p><button>Hover or press me</button></p>
+  <div class="fade">This box fades in and out</div>
+</body>
+</html>

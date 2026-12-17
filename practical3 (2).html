@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form and Product Listing Table</title>
+  <meta name="description" content="Contact form and product table practical">
+  <meta name="keywords" content="HTML, form, table, SEO">
+  <meta name="author" content="Gurleen Kaur">
+  <link rel="icon" href="web.svg" type="image/svg+xml">
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+<h1>Contact Form and Product Listing Table</h1>
+  <h2>Contact Form</h2>
+  <form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Form submitted successfully.';">
+    <p><label>Name: <input type="text" name="name" required></label></p>
+    <p><label>Email: <input type="email" name="email" required></label></p>
+    <p>Gender:
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </p>
+    <p>Interests:
+      <label><input type="checkbox" name="interest" value="web"> Web</label>
+      <label><input type="checkbox" name="interest" value="apps"> Apps</label>
+    </p>
+    <p><label>Course:
+      <select name="course">
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+      </select>
+    </label></p>
+    <p><label>Message:<br><textarea name="message" rows="4" cols="30"></textarea></label></p>
+    <button type="submit">Submit</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <h2>Product Listing</h2>
+  <table border="1" cellspacing="4" cellpadding="8" width="100%">
+    <tr><th>Product</th><th>Category</th><th>Price (₹)</th></tr>
+    <tr><td>Keyboard</td><td>Accessory</td><td align="right">799</td></tr>
+    <tr><td>Mouse</td><td>Accessory</td><td align="right">399</td></tr>
+    <tr><td>Monitor</td><td>Display</td><td align="right">8499</td></tr>
+  </table>
+</body>
+</html>

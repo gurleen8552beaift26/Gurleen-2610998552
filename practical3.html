@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical 3: Contact Form and Product Listing Table</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><a class="back" href="index.html">← Back to Home</a><p>Practical 3</p><h1>Contact Form and Product Listing Table</h1></header>
+<main><h2>Output</h2><iframe src="code/practical3.html" title="Output of practical 3"></iframe>
+<p><a href="code/practical3.html">Open output in full page</a></p>
+<h2>Source code</h2><div class="bar"><h3>code/practical3.html</h3><button data-t="c1">Copy code</button></div><pre><code id="c1"><span class="t">&lt;!DOCTYPE</span> html<span class="t">&gt;</span>
+<span class="t">&lt;html</span> lang=<span class="s">&quot;en&quot;</span><span class="t">&gt;</span>
+<span class="t">&lt;head</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> charset=<span class="s">&quot;UTF-8&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;viewport&quot;</span> content=<span class="s">&quot;width=device-width, initial-scale=1.0&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;title</span><span class="t">&gt;</span>Contact Form and Product Listing Table<span class="t">&lt;/title</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;description&quot;</span> content=<span class="s">&quot;Contact form and product table practical&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;keywords&quot;</span> content=<span class="s">&quot;HTML, form, table, SEO&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;author&quot;</span> content=<span class="s">&quot;Gurleen Kaur&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;link</span> rel=<span class="s">&quot;icon&quot;</span> href=<span class="s">&quot;web.svg&quot;</span> type=<span class="s">&quot;image/svg+xml&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;style</span><span class="t">&gt;</span>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; line-height: 1.6; }
+  <span class="t">&lt;/style</span><span class="t">&gt;</span>
+<span class="t">&lt;/head</span><span class="t">&gt;</span>
+<span class="t">&lt;body</span><span class="t">&gt;</span>
+<span class="t">&lt;h1</span><span class="t">&gt;</span>Contact Form and Product Listing Table<span class="t">&lt;/h1</span><span class="t">&gt;</span>
+  <span class="t">&lt;h2</span><span class="t">&gt;</span>Contact Form<span class="t">&lt;/h2</span><span class="t">&gt;</span>
+  <span class="t">&lt;form</span> onsubmit=<span class="s">&quot;event.preventDefault(); document.getElementById(&#x27;msg&#x27;).textContent=&#x27;Form submitted successfully.&#x27;;&quot;</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span><span class="t">&lt;label</span><span class="t">&gt;</span>Name: <span class="t">&lt;input</span> type=<span class="s">&quot;text&quot;</span> name=<span class="s">&quot;name&quot;</span> required<span class="t">&gt;</span><span class="t">&lt;/label</span><span class="t">&gt;</span><span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span><span class="t">&lt;label</span><span class="t">&gt;</span>Email: <span class="t">&lt;input</span> type=<span class="s">&quot;email&quot;</span> name=<span class="s">&quot;email&quot;</span> required<span class="t">&gt;</span><span class="t">&lt;/label</span><span class="t">&gt;</span><span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span>Gender:
+      <span class="t">&lt;label</span><span class="t">&gt;</span><span class="t">&lt;input</span> type=<span class="s">&quot;radio&quot;</span> name=<span class="s">&quot;gender&quot;</span> value=<span class="s">&quot;female&quot;</span><span class="t">&gt;</span> Female<span class="t">&lt;/label</span><span class="t">&gt;</span>
+      <span class="t">&lt;label</span><span class="t">&gt;</span><span class="t">&lt;input</span> type=<span class="s">&quot;radio&quot;</span> name=<span class="s">&quot;gender&quot;</span> value=<span class="s">&quot;male&quot;</span><span class="t">&gt;</span> Male<span class="t">&lt;/label</span><span class="t">&gt;</span>
+      <span class="t">&lt;label</span><span class="t">&gt;</span><span class="t">&lt;input</span> type=<span class="s">&quot;radio&quot;</span> name=<span class="s">&quot;gender&quot;</span> value=<span class="s">&quot;other&quot;</span><span class="t">&gt;</span> Other<span class="t">&lt;/label</span><span class="t">&gt;</span>
+    <span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span>Interests:
+      <span class="t">&lt;label</span><span class="t">&gt;</span><span class="t">&lt;input</span> type=<span class="s">&quot;checkbox&quot;</span> name=<span class="s">&quot;interest&quot;</span> value=<span class="s">&quot;web&quot;</span><span class="t">&gt;</span> Web<span class="t">&lt;/label</span><span class="t">&gt;</span>
+      <span class="t">&lt;label</span><span class="t">&gt;</span><span class="t">&lt;input</span> type=<span class="s">&quot;checkbox&quot;</span> name=<span class="s">&quot;interest&quot;</span> value=<span class="s">&quot;apps&quot;</span><span class="t">&gt;</span> Apps<span class="t">&lt;/label</span><span class="t">&gt;</span>
+    <span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span><span class="t">&lt;label</span><span class="t">&gt;</span>Course:
+      <span class="t">&lt;select</span> name=<span class="s">&quot;course&quot;</span><span class="t">&gt;</span>
+        <span class="t">&lt;option</span><span class="t">&gt;</span>HTML<span class="t">&lt;/option</span><span class="t">&gt;</span>
+        <span class="t">&lt;option</span><span class="t">&gt;</span>CSS<span class="t">&lt;/option</span><span class="t">&gt;</span>
+        <span class="t">&lt;option</span><span class="t">&gt;</span>JavaScript<span class="t">&lt;/option</span><span class="t">&gt;</span>
+      <span class="t">&lt;/select</span><span class="t">&gt;</span>
+    <span class="t">&lt;/label</span><span class="t">&gt;</span><span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span><span class="t">&lt;label</span><span class="t">&gt;</span>Message:<span class="t">&lt;br</span><span class="t">&gt;</span><span class="t">&lt;textarea</span> name=<span class="s">&quot;message&quot;</span> rows=<span class="s">&quot;4&quot;</span> cols=<span class="s">&quot;30&quot;</span><span class="t">&gt;</span><span class="t">&lt;/textarea</span><span class="t">&gt;</span><span class="t">&lt;/label</span><span class="t">&gt;</span><span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;button</span> type=<span class="s">&quot;submit&quot;</span><span class="t">&gt;</span>Submit<span class="t">&lt;/button</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span> id=<span class="s">&quot;msg&quot;</span> role=<span class="s">&quot;status&quot;</span><span class="t">&gt;</span><span class="t">&lt;/p</span><span class="t">&gt;</span>
+  <span class="t">&lt;/form</span><span class="t">&gt;</span>
+  <span class="t">&lt;h2</span><span class="t">&gt;</span>Product Listing<span class="t">&lt;/h2</span><span class="t">&gt;</span>
+  <span class="t">&lt;table</span> border=<span class="s">&quot;1&quot;</span> cellspacing=<span class="s">&quot;4&quot;</span> cellpadding=<span class="s">&quot;8&quot;</span> width=<span class="s">&quot;100%&quot;</span><span class="t">&gt;</span>
+    <span class="t">&lt;tr</span><span class="t">&gt;</span><span class="t">&lt;th</span><span class="t">&gt;</span>Product<span class="t">&lt;/th</span><span class="t">&gt;</span><span class="t">&lt;th</span><span class="t">&gt;</span>Category<span class="t">&lt;/th</span><span class="t">&gt;</span><span class="t">&lt;th</span><span class="t">&gt;</span>Price (₹)<span class="t">&lt;/th</span><span class="t">&gt;</span><span class="t">&lt;/tr</span><span class="t">&gt;</span>
+    <span class="t">&lt;tr</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Keyboard<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Accessory<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span> align=<span class="s">&quot;right&quot;</span><span class="t">&gt;</span>799<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;/tr</span><span class="t">&gt;</span>
+    <span class="t">&lt;tr</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Mouse<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Accessory<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span> align=<span class="s">&quot;right&quot;</span><span class="t">&gt;</span>399<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;/tr</span><span class="t">&gt;</span>
+    <span class="t">&lt;tr</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Monitor<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span><span class="t">&gt;</span>Display<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;td</span> align=<span class="s">&quot;right&quot;</span><span class="t">&gt;</span>8499<span class="t">&lt;/td</span><span class="t">&gt;</span><span class="t">&lt;/tr</span><span class="t">&gt;</span>
+  <span class="t">&lt;/table</span><span class="t">&gt;</span>
+<span class="t">&lt;/body</span><span class="t">&gt;</span>
+<span class="t">&lt;/html</span><span class="t">&gt;</span>
+</code></pre><p>This code uses the image file <code>code/web.svg</code>. Keep it in the same folder.</p></main><script src="assets/copy.js"></script>
+</body>
+</html>

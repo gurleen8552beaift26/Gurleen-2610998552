@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navigation Bar using Flexbox and Media Queries</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    nav { display: flex; justify-content: space-between; align-items: center; background: #1f2a44; color: white; padding: 12px 20px; }
+    nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+    nav a { color: white; text-decoration: none; }
+    main { min-width: 250px; max-width: 800px; margin: auto; padding: 16px; }
+    @media (max-width: 600px) {
+      nav { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+    <strong>MySite</strong>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h1>Responsive Navigation Bar using Flexbox and Media Queries</h1>
+    <p>Resize the window below 600px to see the menu stack vertically.</p>
+  </main>
+</body>
+</html>

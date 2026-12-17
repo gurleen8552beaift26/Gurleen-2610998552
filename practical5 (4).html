@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Text Formatting, Box Model and Units</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; line-height: 1.6; }
+    .format { font-weight: bold; font-style: italic; letter-spacing: 1px; text-align: center; text-decoration: underline; }
+    .box { background: #dbeafe; padding: 20px; border: 6px solid #1d4ed8; margin: 24px; }
+    .unit { background: #dcfce7; border: 1px solid green; margin: 0.5em 0; font-size: 20px; max-width: 100%; }
+    .px { width: 300px; }
+    .percent { width: 50%; }
+    .em { width: 15em; }
+    .rem { width: 15rem; }
+  </style>
+</head>
+<body>
+<h1>CSS Text Formatting, Box Model and Units</h1>
+  <p class="format">Text formatting: bold, italic, spaced and centred.</p>
+  <div class="box">Box model: content, padding, border, margin</div>
+  <div class="unit px">width: 300px (fixed)</div>
+  <div class="unit percent">width: 50% (of parent)</div>
+  <div class="unit em">width: 15em (of this element's font size)</div>
+  <div class="unit rem">width: 15rem (of the root font size)</div>
+</body>
+</html>

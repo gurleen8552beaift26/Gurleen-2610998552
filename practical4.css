@@ -1,0 +1,5 @@
+/* External CSS */
+body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; }
+h1 { color: gray; }                 /* overridden by internal CSS */
+p { color: #333; padding: 8px; }    /* element selector */
+.note { border-left: 4px solid orange; }

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical 5: CSS Text Formatting, Box Model and Units</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><a class="back" href="index.html">← Back to Home</a><p>Practical 5</p><h1>CSS Text Formatting, Box Model and Units</h1></header>
+<main><h2>Output</h2><iframe src="code/practical5.html" title="Output of practical 5"></iframe>
+<p><a href="code/practical5.html">Open output in full page</a></p>
+<h2>Source code</h2><div class="bar"><h3>code/practical5.html</h3><button data-t="c1">Copy code</button></div><pre><code id="c1"><span class="t">&lt;!DOCTYPE</span> html<span class="t">&gt;</span>
+<span class="t">&lt;html</span> lang=<span class="s">&quot;en&quot;</span><span class="t">&gt;</span>
+<span class="t">&lt;head</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> charset=<span class="s">&quot;UTF-8&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;viewport&quot;</span> content=<span class="s">&quot;width=device-width, initial-scale=1.0&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;title</span><span class="t">&gt;</span>CSS Text Formatting, Box Model and Units<span class="t">&lt;/title</span><span class="t">&gt;</span>
+  <span class="t">&lt;style</span><span class="t">&gt;</span>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; line-height: 1.6; }
+    .format { font-weight: bold; font-style: italic; letter-spacing: 1px; text-align: center; text-decoration: underline; }
+    .box { background: #dbeafe; padding: 20px; border: 6px solid #1d4ed8; margin: 24px; }
+    .unit { background: #dcfce7; border: 1px solid green; margin: 0.5em 0; font-size: 20px; max-width: 100%; }
+    .px { width: 300px; }
+    .percent { width: 50%; }
+    .em { width: 15em; }
+    .rem { width: 15rem; }
+  <span class="t">&lt;/style</span><span class="t">&gt;</span>
+<span class="t">&lt;/head</span><span class="t">&gt;</span>
+<span class="t">&lt;body</span><span class="t">&gt;</span>
+<span class="t">&lt;h1</span><span class="t">&gt;</span>CSS Text Formatting, Box Model and Units<span class="t">&lt;/h1</span><span class="t">&gt;</span>
+  <span class="t">&lt;p</span> class=<span class="s">&quot;format&quot;</span><span class="t">&gt;</span>Text formatting: bold, italic, spaced and centred.<span class="t">&lt;/p</span><span class="t">&gt;</span>
+  <span class="t">&lt;div</span> class=<span class="s">&quot;box&quot;</span><span class="t">&gt;</span>Box model: content, padding, border, margin<span class="t">&lt;/div</span><span class="t">&gt;</span>
+  <span class="t">&lt;div</span> class=<span class="s">&quot;unit px&quot;</span><span class="t">&gt;</span>width: 300px (fixed)<span class="t">&lt;/div</span><span class="t">&gt;</span>
+  <span class="t">&lt;div</span> class=<span class="s">&quot;unit percent&quot;</span><span class="t">&gt;</span>width: 50% (of parent)<span class="t">&lt;/div</span><span class="t">&gt;</span>
+  <span class="t">&lt;div</span> class=<span class="s">&quot;unit em&quot;</span><span class="t">&gt;</span>width: 15em (of this element&#x27;s font size)<span class="t">&lt;/div</span><span class="t">&gt;</span>
+  <span class="t">&lt;div</span> class=<span class="s">&quot;unit rem&quot;</span><span class="t">&gt;</span>width: 15rem (of the root font size)<span class="t">&lt;/div</span><span class="t">&gt;</span>
+<span class="t">&lt;/body</span><span class="t">&gt;</span>
+<span class="t">&lt;/html</span><span class="t">&gt;</span>
+</code></pre></main><script src="assets/copy.js"></script>
+</body>
+</html>

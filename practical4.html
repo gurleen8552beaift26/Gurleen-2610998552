@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical 4: CSS Styles, Selectors and Specificity</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><a class="back" href="index.html">← Back to Home</a><p>Practical 4</p><h1>CSS Styles, Selectors and Specificity</h1></header>
+<main><h2>Output</h2><iframe src="code/practical4.html" title="Output of practical 4"></iframe>
+<p><a href="code/practical4.html">Open output in full page</a></p>
+<h2>Source code</h2><div class="bar"><h3>code/practical4.html</h3><button data-t="c1">Copy code</button></div><pre><code id="c1"><span class="t">&lt;!DOCTYPE</span> html<span class="t">&gt;</span>
+<span class="t">&lt;html</span> lang=<span class="s">&quot;en&quot;</span><span class="t">&gt;</span>
+<span class="t">&lt;head</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> charset=<span class="s">&quot;UTF-8&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;meta</span> name=<span class="s">&quot;viewport&quot;</span> content=<span class="s">&quot;width=device-width, initial-scale=1.0&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;title</span><span class="t">&gt;</span>CSS Styles, Selectors and Specificity<span class="t">&lt;/title</span><span class="t">&gt;</span>
+  <span class="t">&lt;link</span> rel=<span class="s">&quot;stylesheet&quot;</span> href=<span class="s">&quot;practical4.css&quot;</span><span class="t">&gt;</span>
+  <span class="t">&lt;style</span><span class="t">&gt;</span>
+    <span class="c">/* Internal CSS: comes after the external file, so it wins at equal specificity */</span>
+    h1 { color: darkslateblue; }          <span class="c">/* element selector */</span>
+    .note { background: #fff3c4; }        <span class="c">/* class selector */</span>
+    #special { color: green; }            <span class="c">/* ID selector */</span>
+    #top { color: blue; }                 <span class="c">/* overridden by inline style */</span>
+  <span class="t">&lt;/style</span><span class="t">&gt;</span>
+<span class="t">&lt;/head</span><span class="t">&gt;</span>
+<span class="t">&lt;body</span><span class="t">&gt;</span>
+<span class="t">&lt;header</span><span class="t">&gt;</span>
+    <span class="t">&lt;h1</span><span class="t">&gt;</span>CSS Styles, Selectors and Specificity<span class="t">&lt;/h1</span><span class="t">&gt;</span>
+  <span class="t">&lt;/header</span><span class="t">&gt;</span>
+  <span class="t">&lt;main</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span><span class="t">&gt;</span>Styled by an element selector in the external file.<span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span> class=<span class="s">&quot;note&quot;</span><span class="t">&gt;</span>Styled by a class selector.<span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span> id=<span class="s">&quot;special&quot;</span> class=<span class="s">&quot;note&quot;</span><span class="t">&gt;</span>ID selector beats the class selector.<span class="t">&lt;/p</span><span class="t">&gt;</span>
+    <span class="t">&lt;p</span> id=<span class="s">&quot;top&quot;</span> class=<span class="s">&quot;note&quot;</span> style=<span class="s">&quot;color: crimson;&quot;</span><span class="t">&gt;</span>Inline style beats the ID, class and element selectors.<span class="t">&lt;/p</span><span class="t">&gt;</span>
+  <span class="t">&lt;/main</span><span class="t">&gt;</span>
+<span class="t">&lt;/body</span><span class="t">&gt;</span>
+<span class="t">&lt;/html</span><span class="t">&gt;</span>
+</code></pre><div class="bar"><h3>code/practical4.css</h3><button data-t="c2">Copy code</button></div><pre><code id="c2"><span class="c">/* External CSS */</span>
+body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; }
+h1 { color: gray; }                 <span class="c">/* overridden by internal CSS */</span>
+p { color: #333; padding: 8px; }    <span class="c">/* element selector */</span>
+.note { border-left: 4px solid orange; }
+</code></pre></main><script src="assets/copy.js"></script>
+</body>
+</html>

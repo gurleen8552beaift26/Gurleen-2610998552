@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styles, Selectors and Specificity</title>
+  <link rel="stylesheet" href="practical4.css">
+  <style>
+    /* Internal CSS: comes after the external file, so it wins at equal specificity */
+    h1 { color: darkslateblue; }          /* element selector */
+    .note { background: #fff3c4; }        /* class selector */
+    #special { color: green; }            /* ID selector */
+    #top { color: blue; }                 /* overridden by inline style */
+  </style>
+</head>
+<body>
+<header>
+    <h1>CSS Styles, Selectors and Specificity</h1>
+  </header>
+  <main>
+    <p>Styled by an element selector in the external file.</p>
+    <p class="note">Styled by a class selector.</p>
+    <p id="special" class="note">ID selector beats the class selector.</p>
+    <p id="top" class="note" style="color: crimson;">Inline style beats the ID, class and element selectors.</p>
+  </main>
+</body>
+</html>
